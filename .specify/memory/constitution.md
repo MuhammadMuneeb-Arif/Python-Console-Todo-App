@@ -1,55 +1,40 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!--
+Sync Impact Report:
+- Version change: N/A → 1.0.0
+- Added principles: Simplicity First, Scalability Later; Clear Separation of Concerns; Incremental Evolution; Deterministic Behavior; AI-Assisted Features Must Remain Explainable; Phase-Driven Development
+- Added sections: Technology and Architecture Standards; Quality and Testing Standards
+- Templates requiring updates: ⚠ pending - .specify/templates/plan-template.md, .specify/templates/spec-template.md, .specify/templates/tasks-template.md
+- Follow-up TODOs: None
+-->
+# Multi-Phase AI-Native Todo Application (Console → Cloud) Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### Simplicity First, Scalability Later
+Start with simple, deterministic implementations in early phases; No premature optimization; Each phase must be independently runnable and testable
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### Clear Separation of Concerns
+Maintain clear boundaries between phases; Later phases may extend but must not invalidate earlier design decisions; State transitions must be explicit and traceable
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### Incremental Evolution (NON-NEGOTIABLE)
+Progressive complexity following strict engineering discipline; Each subsequent phase builds cleanly on the previous; No phase introduces unnecessary complexity
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### Deterministic Behavior in Early Phases
+Early phases must have predictable outputs and readable console UX; Human-readable, maintainable code throughout all phases
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### AI-Assisted Features Must Remain Explainable and Controllable
+AI actions must be auditable; No autonomous destructive actions without confirmation; High intent accuracy and transparent AI reasoning required
 
-### [PRINCIPLE_6_NAME]
+### Phase-Driven Development with Strict Boundaries
+Each phase has defined technology stack, features, and constraints; Phase standards must be strictly followed
 
+## Technology and Architecture Standards
+Phase I: Python standard library only; Phase II: Next.js, FastAPI, SQLModel, Neon DB; Phase III: OpenAI ChatKit, Agents SDK, MCP SDK; Phase IV: Docker, Minikube, Helm; Phase V: Kafka, Dapr, DigitalOcean DOKS; No hardcoded secrets; Principle of least privilege
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Quality and Testing Standards
+Clear naming conventions; Single responsibility per module; Explicit error handling; Phase I: Manual and unit-level validation; Phase II+: Automated testing encouraged; AI features must include behavioral tests; Type safety and clear API contracts
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+Constitution supersedes all other practices; All phases must follow architectural philosophy; Each phase must be independently runnable and testable; System remains understandable at every scale; Project demonstrates clear learning progression from basics to advanced systems
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: 1.0.0 | **Ratified**: 2026-01-02 | **Last Amended**: 2026-01-02
